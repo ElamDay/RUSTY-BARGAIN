@@ -1,0 +1,16 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Datos originales
+car_data.csv
+*.parquet
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Configuración local
+.env
+.DS_Store
